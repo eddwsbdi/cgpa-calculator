@@ -1,7 +1,7 @@
 # CGPA Calculator
 
 A mobile-friendly CGPA calculator written in plain HTML, CSS, and JavaScript. No frameworks and no build step. Just open `index.html`.  
-[CGPA Calculator](http://146.190.89.67)
+[CGPA Calculator](https://eddwsbdi.github.io/cgpa-calculator/)
 
 ## Features
 - Multiple semesters, each with its own GPA
