@@ -34,8 +34,7 @@ Edit the `GRADES` object in `index.html` to match your university's scale.
 ```
 cgpa-calculator/
 ├── index.html
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ## Possible Improvements
